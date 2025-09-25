@@ -19,9 +19,3 @@ The model uses:
 
 ---
 
-## 📂 Project Structure
-├── lip_sync_detection.ipynb # Main Google Colab notebook
-├── lip_sync_model.py # Model architecture (CNN + RNN + Fusion)
-├── utils/ # Utility functions (data loading, preprocessing)
-├── README.md # Project documentation
-└── requirements.txt # Python dependencies
